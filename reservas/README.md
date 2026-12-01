@@ -1,6 +1,6 @@
 **English** | [Português](#português)
 
-# Projeto Reserva Stays Calendario
+# Automação de Reservas
 
 n8n workflow that listens to the webhooks of **Stays** (a property management system for short-term rentals) and keeps three things in sync: the cleaning control sheet, the operation's Google Calendar and the automatic WhatsApp messages sent to the guest.
 

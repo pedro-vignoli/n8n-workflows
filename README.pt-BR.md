@@ -1,16 +1,6 @@
-```
- _   _   ___   _   _
-| \ | | ( _ ) | \ | |
-|  \| | / _ \ |  \| |
-| |\  || (_) || |\  |
-|_| \_| \___/ |_| \_|
-
-    _     _   _  _____   ___   __  __     _     _____  ___   ___   _   _  ____
-   / \   | | | ||_   _| / _ \ |  \/  |   / \   |_   _||_ _| / _ \ | \ | |/ ___|
-  / _ \  | | | |  | |  | | | || |\/| |  / _ \    | |   | | | | | ||  \| |\___ \
- / ___ \ | |_| |  | |  | |_| || |  | | / ___ \   | |   | | | |_| || |\  | ___) |
-/_/   \_\ \___/   |_|   \___/ |_|  |_|/_/   \_\  |_|  |___| \___/ |_| \_||____/
-```
+<p align="center">
+  <img src="assets/banner.svg" alt="N8N Workflows" width="100%">
+</p>
 
 [English](README.md) | **Português**
 
@@ -28,10 +18,10 @@ Todos os workflows foram sanitizados antes de entrar aqui: credenciais, chaves d
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| [Projeto Agente Atendimento WhatsApp](projeto-agente-atendimento-whatsapp) | Agente de IA que faz o primeiro atendimento de clientes de uma oficina mecânica pelo WhatsApp, com memória de conversa e aviso para a equipe | n8n, OpenAI, Redis, Evolution API |
-| [Projeto Agenda Limpeza WhatsApp](projeto-agenda-limpeza-whatsapp) | Workflow agendado que avisa cada equipe de limpeza, pelo WhatsApp, sobre as tarefas do dia seguinte | n8n, Google Sheets, Evolution API |
-| [Projeto Reserva Stays Calendario](projeto-reserva-stays-calendario) | Escuta os webhooks do PMS (Stays) e mantém a planilha de controle, o Google Calendar e as mensagens ao hóspede sincronizados | n8n, Google Sheets, Google Calendar, Evolution API |
-| [Projeto Onboarding Hospede](projeto-onboarding-hospede) | Recebe o formulário de onboarding do hóspede, grava os dados, atualiza o calendário e avisa a portaria em check-ins no mesmo dia | n8n, Google Sheets, Google Calendar, Evolution API |
+| [Agente de IA de Atendimento](atendimento) | Agente de IA que faz o primeiro atendimento de clientes de uma oficina mecânica pelo WhatsApp, com memória de conversa e aviso para a equipe | n8n, OpenAI, Redis, Evolution API |
+| [Automação de Limpeza](limpeza) | Workflow agendado que avisa cada equipe de limpeza, pelo WhatsApp, sobre as tarefas do dia seguinte | n8n, Google Sheets, Evolution API |
+| [Automação de Reservas](reservas) | Escuta os webhooks do PMS (Stays) e mantém a planilha de controle, o Google Calendar e as mensagens ao hóspede sincronizados | n8n, Google Sheets, Google Calendar, Evolution API |
+| [Automação de Onboarding](onboarding) | Recebe o formulário de onboarding do hóspede, grava os dados, atualiza o calendário e avisa a portaria em check-ins no mesmo dia | n8n, Google Sheets, Google Calendar, Evolution API |
 
 ---
 
@@ -48,11 +38,11 @@ Cada pasta de projeto tem o workflow exportado (`.json`) e um README próprio. P
 ## Estrutura
 
 ```
-automacoes_n8n/
-|-- projeto-agente-atendimento-whatsapp/
-|-- projeto-agenda-limpeza-whatsapp/
-|-- projeto-reserva-stays-calendario/
-|-- projeto-onboarding-hospede/
+n8n-workflows/
+|-- atendimento/
+|-- limpeza/
+|-- onboarding/
+|-- reservas/
 |-- README.md
 `-- README.pt-BR.md
 ```

@@ -1,6 +1,6 @@
 **English** | [Português](#português)
 
-# Projeto Agenda Limpeza WhatsApp
+# Automação de Limpeza
 
 Scheduled n8n workflow that reads the cleaning task register in Google Sheets and tells each team, over WhatsApp, about the next day's tasks.
 

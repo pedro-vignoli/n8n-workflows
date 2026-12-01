@@ -1,6 +1,6 @@
 **English** | [Português](#português)
 
-# Projeto Agente Atendimento WhatsApp
+# Agente de IA de Atendimento
 
 n8n workflow with an AI agent that does the first contact with customers of a car repair shop over WhatsApp. It follows a guided service flow, remembers the conversation and notifies the internal team once the customer's request is complete.
 

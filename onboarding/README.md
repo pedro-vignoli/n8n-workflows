@@ -1,6 +1,6 @@
 **English** | [Português](#português)
 
-# Projeto Onboarding Hospede
+# Automação de Onboarding
 
 n8n workflow that receives, through a webhook, the onboarding form filled in by the guest (ID document, companions, vehicle, acceptance of terms) and spreads that data to every system that needs it: control sheet, Google Calendar, WhatsApp confirmation and, in urgent cases, an automatic alert to the building front desk.
 
